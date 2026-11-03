@@ -1,5 +1,5 @@
 <h1 align="center">Wilfried Ogou</h1>
-<h3 align="center">Cybersecurity Student | Application Control Technician </h3>
+<h3 align="center">Cybersecurity Student | SOC Analyst </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wilfried-ogou/">LinkedIn</a> •
@@ -10,7 +10,7 @@
 
 ### About Me
 
-Junior at the **University of Central Florida** pursuing a B.S. in Information Technology with a Cybersecurity minor (expected 2028). Working full-time as an Application Technician at **ThreatLocker** enforcing zero-trust endpoint security, and serving as an SMP Cadet / Combat Medic in the **U.S. Army Reserve** — all at the same time.
+Junior at the **University of Central Florida** pursuing a B.S. in Information Technology with a Cybersecurity minor (expected 2028). Working full-time as a SOC ANALYST and serving as an SMP Cadet / Combat Medic in the **U.S. Army Reserve** — all at the same time.
 
 I use my free time to build labs, break things, and document everything.
 
