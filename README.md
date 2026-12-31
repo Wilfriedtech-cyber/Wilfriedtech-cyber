@@ -83,8 +83,8 @@ Built a basic Caesar cipher implementation in Java as an introduction to encrypt
 
 ### Currently Working On
 
-- Completing the 4-scenario adversary emulation series
-- Learning Python and Git for scripting and automation
+- CDSA, GCIH AND SPLUNK POWER USER
+- Practice more on threat hunting and DFIR labs
 - Finishing B.S. at UCF (expected 2028)
 
 ---
