@@ -65,17 +65,17 @@ Built a basic Caesar cipher implementation in Java as an introduction to encrypt
 
 ### Technical Skills
 
-**Security:** Threat Detection, Log Analysis, Alert Triage, Phishing Analysis, Incident Response
+**Security:** Threat Detection, Log Analysis, Threat Hunting, DFIR
 
-**SIEM & Monitoring:** Splunk SPL, Sysmon, Windows Event Logs, Suricata
+**SIEM & Monitoring:** Splunk, Elastic
 
 **Adversary Emulation:** MITRE Caldera, MITRE ATT&CK, Mimikatz, Hydra
 
-**Endpoint Security:** Application Allowlisting, Zero Trust, ThreatLocker
+**Endpoint Security:** Application Allowlisting, Zero Trust
 
 **OS & CLI:** Windows, Linux, PowerShell, Bash
 
-**Networking:** TCP/IP, pfSense, Wireshark, Nmap
+**Networking:** Packet analysis, Network Security, IDS/IPS
 
 **Frameworks:** MITRE ATT&CK, NIST, Cyber Kill Chain
 
